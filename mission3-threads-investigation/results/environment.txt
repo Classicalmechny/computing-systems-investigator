@@ -1,0 +1,10 @@
+Run date            : 2026-12-03 15:18:51 
+Environment         : LOCAL (run on the investigator's own laptop, not a cloud service)
+Machine             : Mac14,2 / Apple M2
+OS                  : macOS-26.6.2-arm64-arm-64bit
+CPU cores           : 8 logical; 4 performance + 4 efficiency
+Python              : 3.9.6 (CPython), executable /Library/Developer/CommandLineTools/usr/bin/python3
+GIL enabled         : True
+multiprocessing     : start method = spawn
+Power               : Now drawing from 'AC Power'
+Low Power Mode      : 0 (1 = on)

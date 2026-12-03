@@ -1,0 +1,261 @@
+Run date            : 2026-12-03 15:15:17 
+Environment         : LOCAL (run on the investigator's own laptop, not a cloud service)
+Machine             : Mac14,2 / Apple M2
+OS                  : macOS-26.6.2-arm64-arm-64bit
+CPU cores           : 8 logical; 4 performance + 4 efficiency
+Python              : 3.9.6 (CPython), executable /Library/Developer/CommandLineTools/usr/bin/python3
+GIL enabled         : True
+multiprocessing     : start method = spawn
+Power               : Now drawing from 'AC Power'
+Low Power Mode      : 0 (1 = on) 
+
+--- repetition 1/5 (40 runs, shuffled order) ---
+  cpu_native  threads-8     wall   0.071s  cpu   0.507s  cores 7.13  OK
+  cpu_native  threads-2     wall   0.240s  cpu   0.479s  cores 2.00  OK
+  tiny_tasks  sequential    wall   0.024s  cpu   0.024s  cores 1.00  OK
+  tiny_tasks  processes-1   wall   0.922s  cpu   1.399s  cores 1.52  OK
+  cpu_native  processes-2   wall   0.307s  cpu   0.611s  cores 1.99  OK
+  tiny_tasks  processes-4   wall   1.051s  cpu   1.893s  cores 1.80  OK
+  cpu_python  threads-8     wall   0.655s  cpu   0.658s  cores 1.00  OK
+  cpu_native  threads-16    wall   0.096s  cpu   0.570s  cores 5.95  OK
+  io_wait     threads-4     wall   0.863s  cpu   0.010s  cores 0.01  OK
+  cpu_python  threads-1     wall   0.638s  cpu   0.638s  cores 1.00  OK
+  io_wait     processes-1   wall   3.550s  cpu   0.164s  cores 0.05  OK
+  io_wait     processes-4   wall   0.994s  cpu   0.462s  cores 0.46  OK
+  io_wait     processes-2   wall   1.824s  cpu   0.228s  cores 0.12  OK
+  cpu_python  threads-16    wall   0.630s  cpu   0.633s  cores 1.00  OK
+  cpu_native  threads-4     wall   0.136s  cpu   0.538s  cores 3.94  OK
+  io_wait     threads-1     wall   3.443s  cpu   0.015s  cores 0.00  OK
+  cpu_python  processes-4   wall   0.274s  cpu   0.997s  cores 3.65  OK
+  io_wait     threads-2     wall   1.727s  cpu   0.013s  cores 0.01  OK
+  tiny_tasks  threads-16    wall   0.131s  cpu   0.142s  cores 1.09  OK
+  io_wait     sequential    wall   3.463s  cpu   0.002s  cores 0.00  OK
+  io_wait     threads-16    wall   0.222s  cpu   0.013s  cores 0.06  OK
+  cpu_native  threads-1     wall   0.438s  cpu   0.439s  cores 1.00  OK
+  cpu_native  processes-8   wall   0.213s  cpu   1.331s  cores 6.23  OK
+  tiny_tasks  threads-8     wall   0.121s  cpu   0.124s  cores 1.03  OK
+  tiny_tasks  threads-4     wall   0.130s  cpu   0.137s  cores 1.06  OK
+  cpu_python  processes-8   wall   0.266s  cpu   1.633s  cores 6.14  OK
+  cpu_python  threads-4     wall   0.637s  cpu   0.637s  cores 1.00  OK
+  cpu_python  threads-2     wall   0.614s  cpu   0.614s  cores 1.00  OK
+  io_wait     processes-8   wall   0.563s  cpu   0.823s  cores 1.46  OK
+  cpu_python  sequential    wall   0.625s  cpu   0.625s  cores 1.00  OK
+  tiny_tasks  processes-8   wall   1.093s  cpu   2.360s  cores 2.16  OK
+  cpu_native  processes-4   wall   0.193s  cpu   0.749s  cores 3.87  OK
+  tiny_tasks  threads-1     wall   0.103s  cpu   0.103s  cores 1.00  OK
+  cpu_native  processes-1   wall   0.502s  cpu   0.508s  cores 1.01  OK
+  io_wait     threads-8     wall   0.438s  cpu   0.005s  cores 0.01  OK
+  cpu_python  processes-1   wall   0.685s  cpu   0.691s  cores 1.01  OK
+  tiny_tasks  processes-2   wall   0.961s  cpu   1.566s  cores 1.63  OK
+  tiny_tasks  threads-2     wall   0.096s  cpu   0.095s  cores 0.99  OK
+  cpu_native  sequential    wall   0.452s  cpu   0.450s  cores 0.99  OK
+  cpu_python  processes-2   wall   0.403s  cpu   0.792s  cores 1.96  OK
+--- repetition 2/5 (40 runs, shuffled order) ---
+  io_wait     threads-1     wall   3.457s  cpu   0.015s  cores 0.00  OK
+  cpu_python  threads-8     wall   0.644s  cpu   0.647s  cores 1.00  OK
+  io_wait     sequential    wall   3.455s  cpu   0.002s  cores 0.00  OK
+  tiny_tasks  threads-2     wall   0.122s  cpu   0.123s  cores 1.01  OK
+  cpu_python  processes-2   wall   0.419s  cpu   0.791s  cores 1.89  OK
+  io_wait     threads-8     wall   0.435s  cpu   0.008s  cores 0.02  OK
+  tiny_tasks  threads-8     wall   0.119s  cpu   0.119s  cores 1.01  OK
+  cpu_python  processes-1   wall   0.696s  cpu   0.703s  cores 1.01  OK
+  tiny_tasks  processes-2   wall   0.984s  cpu   1.637s  cores 1.66  OK
+  tiny_tasks  threads-16    wall   0.124s  cpu   0.134s  cores 1.08  OK
+  tiny_tasks  sequential    wall   0.018s  cpu   0.018s  cores 0.99  OK
+  cpu_python  threads-2     wall   0.632s  cpu   0.633s  cores 1.00  OK
+  cpu_native  threads-1     wall   0.436s  cpu   0.437s  cores 1.00  OK
+  cpu_native  processes-1   wall   0.503s  cpu   0.509s  cores 1.01  OK
+  cpu_python  processes-8   wall   0.239s  cpu   1.534s  cores 6.41  OK
+  cpu_python  sequential    wall   0.606s  cpu   0.606s  cores 1.00  OK
+  cpu_native  sequential    wall   0.434s  cpu   0.433s  cores 1.00  OK
+  cpu_native  threads-2     wall   0.245s  cpu   0.480s  cores 1.96  OK
+  tiny_tasks  threads-1     wall   0.125s  cpu   0.126s  cores 1.01  OK
+  cpu_python  processes-4   wall   0.268s  cpu   0.993s  cores 3.71  OK
+  cpu_native  threads-8     wall   0.101s  cpu   0.681s  cores 6.72  OK
+  io_wait     threads-2     wall   1.700s  cpu   0.012s  cores 0.01  OK
+  tiny_tasks  threads-4     wall   0.131s  cpu   0.145s  cores 1.10  OK
+  tiny_tasks  processes-4   wall   1.092s  cpu   1.949s  cores 1.79  OK
+  io_wait     processes-1   wall   3.563s  cpu   0.173s  cores 0.05  OK
+  io_wait     threads-4     wall   0.867s  cpu   0.013s  cores 0.02  OK
+  cpu_python  threads-4     wall   0.646s  cpu   0.645s  cores 1.00  OK
+  io_wait     threads-16    wall   0.219s  cpu   0.013s  cores 0.06  OK
+  io_wait     processes-2   wall   1.832s  cpu   0.260s  cores 0.14  OK
+  io_wait     processes-4   wall   1.002s  cpu   0.490s  cores 0.49  OK
+  cpu_native  processes-4   wall   0.254s  cpu   0.786s  cores 3.10  OK
+  cpu_native  threads-16    wall   0.104s  cpu   0.570s  cores 5.46  OK
+  cpu_python  threads-16    wall   0.644s  cpu   0.646s  cores 1.00  OK
+  cpu_native  processes-2   wall   0.314s  cpu   0.619s  cores 1.97  OK
+  cpu_native  processes-8   wall   0.212s  cpu   1.280s  cores 6.03  OK
+  tiny_tasks  processes-8   wall   1.127s  cpu   2.133s  cores 1.89  OK
+  cpu_native  threads-4     wall   0.142s  cpu   0.505s  cores 3.57  OK
+  cpu_python  threads-1     wall   0.652s  cpu   0.652s  cores 1.00  OK
+  io_wait     processes-8   wall   0.599s  cpu   0.865s  cores 1.44  OK
+  tiny_tasks  processes-1   wall   0.922s  cpu   1.411s  cores 1.53  OK
+--- repetition 3/5 (40 runs, shuffled order) ---
+  cpu_native  threads-4     wall   0.137s  cpu   0.537s  cores 3.92  OK
+  cpu_native  threads-8     wall   0.091s  cpu   0.572s  cores 6.31  OK
+  io_wait     sequential    wall   3.411s  cpu   0.003s  cores 0.00  OK
+  cpu_python  threads-4     wall   0.646s  cpu   0.647s  cores 1.00  OK
+  cpu_python  threads-16    wall   0.652s  cpu   0.657s  cores 1.01  OK
+  cpu_python  threads-2     wall   0.643s  cpu   0.643s  cores 1.00  OK
+  cpu_native  processes-4   wall   0.210s  cpu   0.790s  cores 3.76  OK
+  tiny_tasks  threads-1     wall   0.128s  cpu   0.129s  cores 1.01  OK
+  cpu_native  threads-2     wall   0.242s  cpu   0.482s  cores 1.99  OK
+  cpu_native  threads-1     wall   0.447s  cpu   0.444s  cores 0.99  OK
+  io_wait     threads-2     wall   1.728s  cpu   0.011s  cores 0.01  OK
+  io_wait     processes-4   wall   0.966s  cpu   0.390s  cores 0.40  OK
+  tiny_tasks  threads-4     wall   0.143s  cpu   0.164s  cores 1.14  OK
+  cpu_python  processes-2   wall   0.391s  cpu   0.771s  cores 1.97  OK
+  io_wait     processes-2   wall   1.826s  cpu   0.241s  cores 0.13  OK
+  cpu_native  processes-2   wall   0.277s  cpu   0.553s  cores 2.00  OK
+  cpu_native  processes-8   wall   0.206s  cpu   1.264s  cores 6.14  OK
+  io_wait     threads-1     wall   3.460s  cpu   0.014s  cores 0.00  OK
+  io_wait     threads-16    wall   0.220s  cpu   0.008s  cores 0.04  OK
+  tiny_tasks  processes-2   wall   0.957s  cpu   1.588s  cores 1.66  OK
+  io_wait     threads-8     wall   0.438s  cpu   0.006s  cores 0.01  OK
+  tiny_tasks  processes-4   wall   1.035s  cpu   1.855s  cores 1.79  OK
+  cpu_native  sequential    wall   0.434s  cpu   0.434s  cores 1.00  OK
+  cpu_python  threads-8     wall   0.633s  cpu   0.635s  cores 1.00  OK
+  cpu_python  threads-1     wall   0.630s  cpu   0.630s  cores 1.00  OK
+  cpu_python  sequential    wall   0.619s  cpu   0.619s  cores 1.00  OK
+  cpu_python  processes-4   wall   0.265s  cpu   0.991s  cores 3.74  OK
+  cpu_native  processes-1   wall   0.499s  cpu   0.503s  cores 1.01  OK
+  cpu_python  processes-8   wall   0.248s  cpu   1.610s  cores 6.49  OK
+  cpu_python  processes-1   wall   0.680s  cpu   0.685s  cores 1.01  OK
+  io_wait     threads-4     wall   0.871s  cpu   0.009s  cores 0.01  OK
+  tiny_tasks  processes-1   wall   0.891s  cpu   1.351s  cores 1.52  OK
+  tiny_tasks  processes-8   wall   1.100s  cpu   2.347s  cores 2.13  OK
+  tiny_tasks  threads-2     wall   0.114s  cpu   0.114s  cores 1.00  OK
+  io_wait     processes-8   wall   0.571s  cpu   0.829s  cores 1.45  OK
+  cpu_native  threads-16    wall   0.077s  cpu   0.562s  cores 7.28  OK
+  tiny_tasks  threads-16    wall   0.115s  cpu   0.115s  cores 1.01  OK
+  io_wait     processes-1   wall   3.568s  cpu   0.146s  cores 0.04  OK
+  tiny_tasks  threads-8     wall   0.139s  cpu   0.158s  cores 1.13  OK
+  tiny_tasks  sequential    wall   0.016s  cpu   0.016s  cores 1.00  OK
+--- repetition 4/5 (40 runs, shuffled order) ---
+  cpu_native  sequential    wall   0.435s  cpu   0.435s  cores 1.00  OK
+  io_wait     threads-16    wall   0.219s  cpu   0.010s  cores 0.05  OK
+  tiny_tasks  processes-4   wall   1.029s  cpu   1.801s  cores 1.75  OK
+  cpu_native  processes-8   wall   0.195s  cpu   1.267s  cores 6.50  OK
+  io_wait     sequential    wall   3.458s  cpu   0.002s  cores 0.00  OK
+  cpu_native  processes-1   wall   0.487s  cpu   0.491s  cores 1.01  OK
+  tiny_tasks  threads-8     wall   0.145s  cpu   0.162s  cores 1.12  OK
+  io_wait     threads-2     wall   1.708s  cpu   0.012s  cores 0.01  OK
+  io_wait     processes-8   wall   0.558s  cpu   0.778s  cores 1.39  OK
+  cpu_python  threads-16    wall   0.610s  cpu   0.615s  cores 1.01  OK
+  cpu_native  threads-16    wall   0.075s  cpu   0.542s  cores 7.26  OK
+  cpu_python  processes-4   wall   0.262s  cpu   0.972s  cores 3.71  OK
+  cpu_native  threads-1     wall   0.432s  cpu   0.433s  cores 1.00  OK
+  cpu_python  processes-8   wall   0.232s  cpu   1.580s  cores 6.82  OK
+  cpu_python  threads-1     wall   0.612s  cpu   0.612s  cores 1.00  OK
+  cpu_python  processes-2   wall   0.404s  cpu   0.791s  cores 1.96  OK
+  tiny_tasks  processes-2   wall   0.947s  cpu   1.557s  cores 1.64  OK
+  cpu_native  threads-2     wall   0.234s  cpu   0.468s  cores 2.00  OK
+  tiny_tasks  processes-8   wall   1.090s  cpu   2.331s  cores 2.14  OK
+  io_wait     processes-4   wall   0.968s  cpu   0.381s  cores 0.39  OK
+  cpu_native  threads-8     wall   0.088s  cpu   0.613s  cores 6.98  OK
+  tiny_tasks  threads-16    wall   0.112s  cpu   0.117s  cores 1.04  OK
+  cpu_python  threads-2     wall   0.635s  cpu   0.636s  cores 1.00  OK
+  cpu_python  sequential    wall   0.628s  cpu   0.627s  cores 1.00  OK
+  io_wait     threads-8     wall   0.434s  cpu   0.010s  cores 0.02  OK
+  tiny_tasks  threads-4     wall   0.130s  cpu   0.139s  cores 1.07  OK
+  io_wait     threads-4     wall   0.864s  cpu   0.009s  cores 0.01  OK
+  cpu_native  threads-4     wall   0.139s  cpu   0.539s  cores 3.87  OK
+  cpu_python  processes-1   wall   0.684s  cpu   0.690s  cores 1.01  OK
+  cpu_python  threads-4     wall   0.632s  cpu   0.633s  cores 1.00  OK
+  tiny_tasks  processes-1   wall   0.907s  cpu   1.393s  cores 1.53  OK
+  tiny_tasks  threads-1     wall   0.108s  cpu   0.109s  cores 1.00  OK
+  io_wait     processes-2   wall   1.822s  cpu   0.208s  cores 0.11  OK
+  cpu_python  threads-8     wall   0.634s  cpu   0.639s  cores 1.01  OK
+  tiny_tasks  sequential    wall   0.016s  cpu   0.016s  cores 1.00  OK
+  cpu_native  processes-2   wall   0.299s  cpu   0.593s  cores 1.99  OK
+  io_wait     threads-1     wall   3.472s  cpu   0.015s  cores 0.00  OK
+  cpu_native  processes-4   wall   0.192s  cpu   0.745s  cores 3.89  OK
+  io_wait     processes-1   wall   3.570s  cpu   0.140s  cores 0.04  OK
+  tiny_tasks  threads-2     wall   0.121s  cpu   0.125s  cores 1.03  OK
+--- repetition 5/5 (40 runs, shuffled order) ---
+  cpu_python  processes-2   wall   0.388s  cpu   0.765s  cores 1.97  OK
+  cpu_native  processes-2   wall   0.274s  cpu   0.547s  cores 2.00  OK
+  cpu_native  threads-4     wall   0.135s  cpu   0.536s  cores 3.96  OK
+  io_wait     processes-8   wall   0.556s  cpu   0.729s  cores 1.31  OK
+  cpu_python  threads-2     wall   0.624s  cpu   0.624s  cores 1.00  OK
+  cpu_native  sequential    wall   0.437s  cpu   0.437s  cores 1.00  OK
+  cpu_native  threads-1     wall   0.435s  cpu   0.436s  cores 1.00  OK
+  tiny_tasks  processes-1   wall   0.911s  cpu   1.389s  cores 1.52  OK
+  io_wait     threads-16    wall   0.219s  cpu   0.010s  cores 0.04  OK
+  io_wait     threads-1     wall   3.470s  cpu   0.011s  cores 0.00  OK
+  tiny_tasks  threads-1     wall   0.092s  cpu   0.092s  cores 1.00  OK
+  tiny_tasks  threads-4     wall   0.128s  cpu   0.142s  cores 1.11  OK
+  io_wait     processes-2   wall   1.803s  cpu   0.196s  cores 0.11  OK
+  cpu_python  threads-1     wall   0.607s  cpu   0.607s  cores 1.00  OK
+  tiny_tasks  processes-4   wall   1.015s  cpu   1.803s  cores 1.78  OK
+  tiny_tasks  threads-16    wall   0.103s  cpu   0.103s  cores 1.00  OK
+  cpu_python  threads-4     wall   0.636s  cpu   0.637s  cores 1.00  OK
+  cpu_python  sequential    wall   0.607s  cpu   0.607s  cores 1.00  OK
+  cpu_native  threads-2     wall   0.238s  cpu   0.469s  cores 1.98  OK
+  cpu_python  processes-1   wall   0.685s  cpu   0.690s  cores 1.01  OK
+  cpu_native  threads-8     wall   0.076s  cpu   0.562s  cores 7.35  OK
+  tiny_tasks  processes-2   wall   0.954s  cpu   1.587s  cores 1.66  OK
+  io_wait     threads-2     wall   1.714s  cpu   0.012s  cores 0.01  OK
+  io_wait     threads-4     wall   0.863s  cpu   0.010s  cores 0.01  OK
+  io_wait     processes-1   wall   3.549s  cpu   0.148s  cores 0.04  OK
+  cpu_python  processes-8   wall   0.257s  cpu   1.593s  cores 6.21  OK
+  tiny_tasks  processes-8   wall   1.099s  cpu   2.355s  cores 2.14  OK
+  cpu_native  processes-4   wall   0.200s  cpu   0.765s  cores 3.82  OK
+  cpu_native  threads-16    wall   0.081s  cpu   0.559s  cores 6.92  OK
+  cpu_python  threads-8     wall   0.632s  cpu   0.635s  cores 1.01  OK
+  cpu_native  processes-8   wall   0.193s  cpu   1.265s  cores 6.56  OK
+  io_wait     sequential    wall   3.460s  cpu   0.002s  cores 0.00  OK
+  cpu_native  processes-1   wall   0.487s  cpu   0.492s  cores 1.01  OK
+  cpu_python  threads-16    wall   0.629s  cpu   0.633s  cores 1.01  OK
+  io_wait     processes-4   wall   0.977s  cpu   0.416s  cores 0.43  OK
+  tiny_tasks  threads-2     wall   0.093s  cpu   0.094s  cores 1.00  OK
+  cpu_python  processes-4   wall   0.258s  cpu   0.969s  cores 3.75  OK
+  tiny_tasks  sequential    wall   0.015s  cpu   0.015s  cores 1.00  OK
+  io_wait     threads-8     wall   0.436s  cpu   0.011s  cores 0.03  OK
+  tiny_tasks  threads-8     wall   0.141s  cpu   0.158s  cores 1.12  OK
+
+SUMMARY (median of 5 runs; speed-up = sequential time / this time)
+workload    approach       median s         min-max s  speed-up  cores
+cpu_python  sequential        0.619    0.606-0.628        1.00x   1.00
+cpu_python  threads-1         0.630    0.607-0.652        0.98x   1.00
+cpu_python  threads-2         0.632    0.614-0.643        0.98x   1.00
+cpu_python  threads-4         0.637    0.631-0.646        0.97x   1.00
+cpu_python  threads-8         0.634    0.632-0.655        0.98x   1.00
+cpu_python  threads-16        0.630    0.610-0.652        0.98x   1.01
+cpu_python  processes-1       0.685    0.680-0.696        0.90x   1.01
+cpu_python  processes-2       0.403    0.388-0.419        1.53x   1.96
+cpu_python  processes-4       0.265    0.258-0.274        2.34x   3.71
+cpu_python  processes-8       0.248    0.232-0.266        2.49x   6.41
+io_wait     sequential        3.458    3.411-3.463        1.00x   0.00
+io_wait     threads-1         3.460    3.443-3.472        1.00x   0.00
+io_wait     threads-2         1.714    1.700-1.728        2.02x   0.01
+io_wait     threads-4         0.865    0.863-0.871        4.00x   0.01
+io_wait     threads-8         0.436    0.434-0.438        7.94x   0.02
+io_wait     threads-16        0.219    0.219-0.222       15.79x   0.05
+io_wait     processes-1       3.563    3.549-3.570        0.97x   0.04
+io_wait     processes-2       1.824    1.803-1.832        1.90x   0.12
+io_wait     processes-4       0.977    0.966-1.002        3.54x   0.43
+io_wait     processes-8       0.563    0.556-0.599        6.15x   1.44
+cpu_native  sequential        0.435    0.434-0.453        1.00x   1.00
+cpu_native  threads-1         0.436    0.432-0.447        1.00x   1.00
+cpu_native  threads-2         0.240    0.234-0.245        1.82x   1.99
+cpu_native  threads-4         0.137    0.135-0.142        3.18x   3.92
+cpu_native  threads-8         0.088    0.071-0.101        4.96x   6.98
+cpu_native  threads-16        0.081    0.075-0.104        5.39x   6.92
+cpu_native  processes-1       0.499    0.487-0.503        0.87x   1.01
+cpu_native  processes-2       0.299    0.274-0.314        1.46x   1.99
+cpu_native  processes-4       0.200    0.192-0.254        2.17x   3.82
+cpu_native  processes-8       0.206    0.193-0.213        2.11x   6.23
+tiny_tasks  sequential        0.016    0.015-0.024        1.00x   1.00
+tiny_tasks  threads-1         0.108    0.092-0.128        0.15x   1.00
+tiny_tasks  threads-2         0.114    0.093-0.122        0.14x   1.00
+tiny_tasks  threads-4         0.130    0.128-0.143        0.12x   1.10
+tiny_tasks  threads-8         0.139    0.119-0.145        0.12x   1.12
+tiny_tasks  threads-16        0.115    0.103-0.131        0.14x   1.04
+tiny_tasks  processes-1       0.911    0.891-0.922        0.02x   1.52
+tiny_tasks  processes-2       0.957    0.947-0.984        0.02x   1.66
+tiny_tasks  processes-4       1.036    1.015-1.092        0.02x   1.79
+tiny_tasks  processes-8       1.099    1.090-1.127        0.01x   2.14
+
+Saved results/raw_runs.csv, results/summary.csv, results/environment.txt
