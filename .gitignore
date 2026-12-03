@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+report/
+.gitlog.txt
+mission2-task-monitor/winid

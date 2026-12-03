@@ -1,0 +1,3 @@
+# benchmark.py and workloads.py need only the Python standard library (3.9+).
+# plot_results.py needs:
+matplotlib>=3.5

@@ -1,0 +1,119 @@
+
+=================== Date of capture ===================
+Thu Dec  3 14:44:17 IST 2026
+
+=================== Operating system  (sw_vers, uname -m) ===================
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+Architecture: arm64
+Kernel (Darwin) release: 25.6.0
+
+=================== Hardware overview  (system_profiler SPHardwareDataType) ===================
+Hardware:
+
+    Hardware Overview:
+
+      Model Name: MacBook Air
+      Model Identifier: Mac14,2
+      Model Number: MLXW3HN/A
+      Chip: Apple M2
+      Total Number of Cores: 8 (4 Performance and 4 Efficiency)
+      Memory: 8 GB
+      System Firmware Version: 18000.161.10
+      OS Loader Version: 18000.161.10
+
+
+=================== Processor topology  (sysctl) ===================
+CPU brand string: Apple M2
+hw.physicalcpu: 8
+hw.logicalcpu: 8
+hw.nperflevels: 2
+hw.perflevel0.name: Performance
+hw.perflevel0.physicalcpu: 4
+hw.perflevel0.l1icachesize: 196608
+hw.perflevel0.l1dcachesize: 131072
+hw.perflevel0.l2cachesize: 16777216
+hw.perflevel1.name: Efficiency
+hw.perflevel1.physicalcpu: 4
+hw.perflevel1.l1icachesize: 131072
+hw.perflevel1.l1dcachesize: 65536
+hw.perflevel1.l2cachesize: 4194304
+hw.cachelinesize: 128
+hw.pagesize: 16384
+
+=================== Memory  (system_profiler SPMemoryDataType, sysctl hw.memsize) ===================
+Memory:
+
+      Memory: 8 GB
+      Type: LPDDR5
+      Manufacturer: Micron
+
+hw.memsize (bytes): 8589934592
+
+=================== Memory in use right now  (top header, vm_stat page size) ===================
+Processes: 517 total, 5 running, 512 sleeping, 3489 threads 
+PhysMem: 7506M used (1631M wired, 3176M compressor), 109M unused.
+VM: 277T vsize, 6144M framework vsize, 6562942(0) swapins, 8176227(0) swapouts.
+vm.swapusage: total = 4096.00M  used = 3158.38M  free = 937.62M  (encrypted)
+
+=================== Storage  (df -h, diskutil info /) ===================
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s5   228Gi   117Gi    73Gi    62%    1.6M  764M    0%   /System/Volumes/Data
+   Volume Name:               Macintosh HD
+   File System Personality:   APFS
+   Protocol:                  Apple Fabric
+   Container Total Space:     245.1 GB (245107195904 Bytes) (exactly 478724992 512-Byte-Units)
+   Container Free Space:      78.2 GB (78190411776 Bytes) (exactly 152715648 512-Byte-Units)
+   Device Location:           Internal
+   Solid State:               Yes
+
+=================== Storage device  (system_profiler SPNVMeDataType) ===================
+          Capacity: 251 GB (2,51,00,01,93,024 bytes)
+          TRIM Support: Yes
+          Model: APPLE SSD AP0256Z
+          Removable Media: No
+          S.M.A.R.T. status: Verified
+              Capacity: 524.3 MB (52,42,88,000 bytes)
+
+=================== Network interfaces  (networksetup -listallhardwareports, MACs removed) ===================
+Hardware Port: Ethernet Adapter (en3)
+Device: en3
+Hardware Port: Ethernet Adapter (en4)
+Device: en4
+Hardware Port: Thunderbolt Bridge
+Device: bridge0
+Hardware Port: Wi-Fi
+Device: en0
+Hardware Port: Thunderbolt 1
+Device: en1
+Hardware Port: Thunderbolt 2
+Device: en2
+Interface carrying the default route: en0
+
+=================== I/O: Thunderbolt / USB4 ports  (system_profiler SPThunderboltDataType) ===================
+    Thunderbolt/USB4 Bus 1:
+          Speed: Up to 40 Gb/s
+    Thunderbolt/USB4 Bus 0:
+          Speed: Up to 40 Gb/s
+
+=================== I/O: Graphics and displays  (system_profiler SPDisplaysDataType) ===================
+      Chipset Model: Apple M2
+      Type: GPU
+      Total Number of Cores: 8
+      Metal Support: Metal 4
+          Display Type: Built-in Liquid Retina Display
+          Resolution: 2560 x 1664 Retina
+          Connection Type: Internal
+          Resolution: 1920 x 1080 (1080p FHD - Full High Definition)
+          UI Looks like: 1920 x 1080 @ 144.00Hz
+
+=================== Battery  (system_profiler SPPowerDataType) ===================
+          Cycle Count: 434
+          Condition: Normal
+          Maximum Capacity: 86%
+
+=================== Python and Git available on this device ===================
+python3: /usr/bin/python3 -> Python 3.9.6
+GIL present (CPython build with GIL): True
+git version 2.50.1 (Apple Git-155)
