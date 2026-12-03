@@ -34,6 +34,10 @@ TITLES = {
 def series(workload, approach, key):
     rs = [r for r in rows if r["workload"] == workload and r["approach"] == approach]
     rs.sort(key=lambda r: int(r["workers"]))
+    if key == "speedup_vs_sequential":      # recompute from exact medians (CSV value is rounded to 2 dp)
+        seq = next(float(r["median_wall_s"]) for r in rows
+                   if r["workload"] == workload and r["approach"] == "sequential")
+        return [int(r["workers"]) for r in rs], [seq / float(r["median_wall_s"]) for r in rs]
     return [int(r["workers"]) for r in rs], [float(r[key]) for r in rs]
 
 
@@ -60,11 +64,13 @@ for ax, w in zip(axes.flat, TITLES):
     ax.axhline(1, color=REF, lw=1)                                             # sequential baseline
     ax.plot(tx, ty, color=BLUE, lw=2, marker="o", ms=5, mec="white", mew=1.5, label="Threads")
     ax.plot(px, py, color=ORANGE, lw=2, marker="s", ms=5, mec="white", mew=1.5, label="Processes")
-    label_end(ax, tx, ty, f"Threads {ty[-1]:.2g}x")
-    label_end(ax, px, py, f"Processes {py[-1]:.2g}x")
+    label_end(ax, tx, ty, f"Threads {ty[-1]:.2g}x", 7 if ty[-1] >= py[-1] else -7)
+    label_end(ax, px, py, f"Processes {py[-1]:.2g}x", -7 if ty[-1] >= py[-1] else 7)
     ax.set_yscale("log", base=2)
     lo = min(ty + py + [1])
-    ticks = [v for v in [1/64, 1/16, 1/4, 1/2, 1, 2, 4, 8, 16] if v >= lo / 1.5]
+    ticks = [v for v in [1/128, 1/32, 1/8, 1/2, 1, 2, 4, 8, 16] if v >= lo / 2]
+    if lo >= 0.5:
+        ticks = [1, 2, 4, 8, 16]
     ax.yaxis.set_major_locator(FixedLocator(ticks))
     ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:g}x" if v >= 1 else f"1/{1/v:g}x"))
     ax.yaxis.set_minor_locator(NullLocator())
