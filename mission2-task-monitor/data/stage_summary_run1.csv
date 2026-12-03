@@ -1,0 +1,5 @@
+stage,samples,cpu_busy_mean_%,cpu_busy_max_%,processes_end,threads_end,chrome_procs_end,chrome_procs_max,chrome_threads_max,chrome_mem_max_MB,mem_used_end_MB,mem_unused_end_MB,compressor_end_MB,swap_used_end_MB,net_in_total_MB,net_out_total_MB,disk_read_total_MB,disk_write_total_MB
+before,32,9.1,20.7,446,2434,0,0,0,0,7455,160,541,1442,0.22,0.18,81.0,24.7
+during,44,17.5,42.8,484,2898,33,38,640,2022,7433,182,1238,1410,74.24,5.5,685.7,385.7
+after,31,7.3,19.5,486,2920,37,43,717,1702,7550,66,1139,1410,26.17,1.02,56.8,91.2
+closing,42,5.2,26.1,444,2286,0,0,0,0,6082,1533,884,1410,0.29,0.09,65.0,28.4

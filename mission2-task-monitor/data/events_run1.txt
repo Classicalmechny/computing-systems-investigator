@@ -1,0 +1,16 @@
+15:04:57  t=   0.0s  recording started
+15:04:57  t=   0.0s  STAGE -> BEFORE
+15:05:23  t=  26.2s  top text snapshot (before)
+15:05:42  t=  45.6s  STAGE -> DURING
+15:05:42  t=  45.6s  autopilot: opened tab 1/5  https://www.wikipedia.org
+15:05:53  t=  55.8s  autopilot: opened tab 2/5  https://www.youtube.com
+15:06:03  t=  66.0s  autopilot: opened tab 3/5  https://github.com
+15:06:13  t=  76.1s  autopilot: opened tab 4/5  https://www.bbc.com/news
+15:06:23  t=  86.3s  autopilot: opened tab 5/5  https://www.google.com/maps
+15:06:37  t= 100.6s  top text snapshot (during)
+15:06:57  t= 120.4s  STAGE -> AFTER
+15:07:38  t= 161.7s  top text snapshot (after)
+15:07:57  t= 180.4s  STAGE -> CLOSING
+15:07:57  t= 180.5s  autopilot: asked Chrome to quit (same as Cmd+Q)
+15:08:37  t= 220.3s  top text snapshot (closing)
+15:08:58  t= 241.2s  recording finished

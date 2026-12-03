@@ -1,0 +1,156 @@
+
+=== BEFORE stage snapshot at 15:05:20 - 0 Chrome processes ===
+   PID   RSS_MB   %CPU  PROCESS TYPE                       NAME
+
+##### BEFORE - top snapshot at 15:05:23 (text equivalent of an Activity Monitor screenshot) #####
+Processes: 449 total, 2 running, 447 sleeping, 2466 threads 
+2026/12/03 15:05:24
+Load Avg: 6.67, 4.41, 3.45 
+CPU usage: 8.0% user, 2.97% sys, 89.1% idle 
+PhysMem: 7452M used (1464M wired, 544M compressor), 164M unused.
+VM: 191T vsize, 6144M framework vsize, 6714075(4) swapins, 8366616(0) swapouts.
+Networks: packets: 35090840/40G in, 17886034/8770M out.
+Disks: 61899512/1220G read, 26308630/383G written.
+PID    COMMAND          %CPU #TH   MEM   
+16751  Activity Monitor 13.6 10    66M+  
+14955  Terminal         7.9  8     88M   
+164    WindowServer     7.2  19    435M- 
+17005  top              7.1  1/1   3664K+
+575    NotificationCent 5.3  7     62M+  
+0      kernel_task      4.0  553/8 74M   
+54360  opencode.exe     3.8  19    217M- 
+11474  sysmond          3.6  2     1776K 
+14963  2.1.334          3.2  20    387M  
+96     fseventsd        2.5  15    5872K-
+
+=== DURING stage snapshot at 15:06:19 - 22 Chrome processes ===
+   PID   RSS_MB   %CPU  PROCESS TYPE                       NAME
+ 17229    310.7    2.5  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17146    310.1    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17152    265.6    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17074    251.0   35.6  browser (main)                     Google Chrome
+ 17086    141.2    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17280    123.9    0.7  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17080    122.0    6.5  gpu-process                        Google Chrome Helper (Aperitif)
+ 17084    111.7    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17285    105.4    0.1  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17288    104.3    8.7  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17279     83.3    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17286     83.3    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17277     82.6    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17278     79.6    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17263     79.1    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17081     76.6    3.8  utility [network]                  Google Chrome Helper (Aperitif)
+ 17151     73.2    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17293     63.1    0.9  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17160     51.2    0.0  utility [video_capture]            Google Chrome Helper (Aperitif)
+ 17082     35.4    0.0  utility [storage]                  Google Chrome Helper (Aperitif)
+ 17159     33.0    0.0  utility [audio]                    Google Chrome Helper (Aperitif)
+ 17076      7.8    0.0  browser (main)                     chrome_crashpad_handler
+
+##### DURING - top snapshot at 15:06:37 (text equivalent of an Activity Monitor screenshot) #####
+Processes: 483 total, 2 running, 481 sleeping, 2854 threads 
+2026/12/03 15:06:39
+Load Avg: 4.03, 4.12, 3.42 
+CPU usage: 6.53% user, 4.54% sys, 88.92% idle 
+PhysMem: 7344M used (1458M wired, 1281M compressor), 271M unused.
+VM: 239T vsize, 6144M framework vsize, 6715652(8) swapins, 8366616(0) swapouts.
+Networks: packets: 35148208/40G in, 17912138/8775M out.
+Disks: 61929137/1220G read, 26333365/384G written.
+PID    COMMAND          %CPU #TH   MEM   
+17152  Google Chrome He 14.7 24    125M- 
+17374  top              7.5  1/1   3808K+
+164    WindowServer     5.7  18    443M+ 
+0      kernel_task      4.9  553/8 74M+  
+6019   opencode.exe     4.0  32    597M  
+16751  Activity Monitor 3.2  6     66M+  
+11474  sysmond          3.0  2     1840K 
+11673  opencode.exe     2.2  18    341M+ 
+44842  opencode.exe     2.2  17    211M  
+12641  WhatsApp         1.8  46    288M  
+
+=== AFTER stage snapshot at 15:07:27 - 38 Chrome processes ===
+   PID   RSS_MB   %CPU  PROCESS TYPE                       NAME
+ 17074    307.2    5.6  browser (main)                     Google Chrome
+ 17324    305.0    0.4  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17229    254.8    0.2  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17152    219.4    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17146    173.3    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17080    134.8    0.6  gpu-process                        Google Chrome Helper (Aperitif)
+ 17288    113.2    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17086    113.1    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17280    112.0    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17307    105.1    0.7  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17084     91.1    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17425     89.7    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17315     88.3    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17298     86.5    0.1  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17293     86.1    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17081     83.8    4.6  utility [network]                  Google Chrome Helper (Aperitif)
+ 17348     79.2    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17450     78.4    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17447     78.3    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17444     78.2    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17416     78.1    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17263     76.6    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17310     76.5    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17286     75.0    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17279     74.9    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17278     73.1    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17349     72.1    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17325     71.5    0.1  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17452     70.9    0.0  browser (main)                     (Google Chrome He)
+ 17430     70.8    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17330     70.6    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17328     69.5    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17151     66.0    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17525     63.2    0.2  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 17160     47.1    0.0  utility [video_capture]            Google Chrome Helper (Aperitif)
+ 17082     35.2    0.0  utility [storage]                  Google Chrome Helper (Aperitif)
+ 17159     30.8    0.0  utility [audio]                    Google Chrome Helper (Aperitif)
+ 17076      7.8    0.0  browser (main)                     chrome_crashpad_handler
+
+##### AFTER - top snapshot at 15:07:38 (text equivalent of an Activity Monitor screenshot) #####
+Processes: 486 total, 2 running, 484 sleeping, 2922 threads 
+2026/12/03 15:07:40
+Load Avg: 2.75, 3.77, 3.34 
+CPU usage: 2.74% user, 3.50% sys, 93.75% idle 
+PhysMem: 7541M used (1360M wired, 1196M compressor), 75M unused.
+VM: 248T vsize, 6144M framework vsize, 6716423(0) swapins, 8366616(0) swapouts.
+Networks: packets: 35167343/40G in, 17920281/8776M out.
+Disks: 61934143/1220G read, 26335710/384G written.
+PID    COMMAND          %CPU #TH   MEM   
+17554  top              7.9  1/1   3824K+
+12641  WhatsApp         5.0  45    288M+ 
+1      launchd          4.5  3     22M   
+0      kernel_task      3.4  553/8 74M   
+14963  2.1.334          3.2  15    388M  
+164    WindowServer     2.3  18    436M  
+5436   opencode.exe     1.1  18    337M+ 
+11673  opencode.exe     1.1  18    341M+ 
+17080  Google Chrome He 0.9  20    353M- 
+44842  opencode.exe     0.9  17    211M  
+
+=== CLOSING stage snapshot at 15:08:27 - 0 Chrome processes ===
+   PID   RSS_MB   %CPU  PROCESS TYPE                       NAME
+
+##### CLOSING - top snapshot at 15:08:37 (text equivalent of an Activity Monitor screenshot) #####
+Processes: 445 total, 3 running, 442 sleeping, 2313 threads 
+2026/12/03 15:08:38
+Load Avg: 2.17, 3.43, 3.23 
+CPU usage: 2.7% user, 1.72% sys, 96.20% idle 
+PhysMem: 6095M used (1330M wired, 886M compressor), 1520M unused.
+VM: 189T vsize, 6144M framework vsize, 6716499(0) swapins, 8366616(0) swapouts.
+Networks: packets: 35175349/40G in, 17923414/8776M out.
+Disks: 61937053/1220G read, 26337120/384G written.
+PID    COMMAND          %CPU #TH   MEM   
+17709  top              6.3  1/1   3648K+
+5436   opencode.exe     3.6  17    337M  
+16751  Activity Monitor 2.3  9     65M-  
+0      kernel_task      2.3  553/8 74M   
+12641  WhatsApp         1.8  41    288M  
+164    WindowServer     1.4  19/2  465M  
+11673  opencode.exe     1.1  17    340M  
+822    Orca Agents      0.8  19    72M   
+54360  opencode.exe     0.8  19    217M  
+44842  opencode.exe     0.7  17    211M  

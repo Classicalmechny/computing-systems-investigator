@@ -1,0 +1,154 @@
+
+=== BEFORE stage snapshot at 15:22:27 - 0 Chrome processes ===
+   PID   RSS_MB   %CPU  PROCESS TYPE                       NAME
+
+##### BEFORE - top snapshot at 15:22:30 (text equivalent of an Activity Monitor screenshot) #####
+Processes: 501 total, 2 running, 499 sleeping, 2654 threads 
+2026/12/03 15:22:31
+Load Avg: 1.56, 2.17, 2.55 
+CPU usage: 8.77% user, 4.38% sys, 86.83% idle 
+PhysMem: 7453M used (1653M wired, 1504M compressor), 162M unused.
+VM: 221T vsize, 6144M framework vsize, 6736821(0) swapins, 8378457(0) swapouts.
+Networks: packets: 35191756/40G in, 17940200/8782M out.
+Disks: 62153849/1226G read, 26372617/384G written.
+PID    COMMAND          %CPU #TH   MEM   
+528    ControlCenter    31.2 7     70M-  
+164    WindowServer     27.6 19    586M+ 
+0      kernel_task      10.9 553/8 66M-  
+14955  Terminal         8.5  6     148M  
+19309  top              6.4  1/1   3808K+
+14963  2.1.334          2.8  15    423M- 
+12641  WhatsApp         2.6  47    333M  
+18221  Wispr Flow       2.6  17    15M   
+18231  Wispr Flow Helpe 1.8  20    171M  
+179    coreaudiod       1.6  9     24M   
+
+=== DURING stage snapshot at 15:23:26 - 22 Chrome processes ===
+   PID   RSS_MB   %CPU  PROCESS TYPE                       NAME
+ 19532    298.4    3.7  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19375    229.1   14.4  browser (main)                     Google Chrome
+ 19455    214.0    0.3  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19443    145.9   11.2  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19590    133.0    0.4  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19387    117.9    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19381    107.5    1.0  gpu-process                        Google Chrome Helper (Aperitif)
+ 19591     99.9    2.8  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19385     97.3    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19596     80.8    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19569     77.6    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19589     76.8    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19382     73.8    2.3  utility [network]                  Google Chrome Helper (Aperitif)
+ 19587     73.5    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19588     73.2    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19598     69.0    0.9  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19605     62.9   11.6  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19448     61.8    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19461     42.1    0.0  utility [video_capture]            Google Chrome Helper (Aperitif)
+ 19383     29.0    0.0  utility [storage]                  Google Chrome Helper (Aperitif)
+ 19460     26.4    0.0  utility [audio]                    Google Chrome Helper (Aperitif)
+ 19377      7.8    0.0  crash reporter                     chrome_crashpad_handler
+
+##### DURING - top snapshot at 15:23:44 (text equivalent of an Activity Monitor screenshot) #####
+Processes: 540 total, 2 running, 538 sleeping, 3165 threads 
+2026/12/03 15:23:46
+Load Avg: 3.34, 2.49, 2.63 
+CPU usage: 10.34% user, 4.88% sys, 84.77% idle 
+PhysMem: 7503M used (1714M wired, 2259M compressor), 112M unused.
+VM: 269T vsize, 6144M framework vsize, 6737822(4) swapins, 8378457(0) swapouts.
+Networks: packets: 35249114/40G in, 17962841/8786M out.
+Disks: 62189436/1226G read, 26399079/385G written.
+PID    COMMAND          %CPU #TH   MEM   
+528    ControlCenter    19.4 8     70M-  
+164    WindowServer     19.4 19    621M- 
+14955  Terminal         10.2 7     173M- 
+0      kernel_task      9.4  553/8 66M+  
+19455  Google Chrome He 8.8  22    110M- 
+19718  top              6.5  1/1   4240K+
+14963  2.1.334          4.1  15    447M+ 
+12641  WhatsApp         2.6  43    312M  
+18221  Wispr Flow       2.3  17    15M-  
+19382  Google Chrome He 2.1  18    32M+  
+
+=== AFTER stage snapshot at 15:24:33 - 36 Chrome processes ===
+   PID   RSS_MB   %CPU  PROCESS TYPE                       NAME
+ 19375    250.7    0.7  browser (main)                     Google Chrome
+ 19625    204.3    0.5  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19532    203.9    0.1  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19443    157.2    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19455    132.6    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19590    111.9    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19671    104.0    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19381     97.2    1.5  gpu-process                        Google Chrome Helper (Aperitif)
+ 19387     96.3    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19646     83.7    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19612     83.6    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19598     82.3    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19679     80.4    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19385     78.7    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19674     78.5    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19382     77.2    0.6  utility [network]                  Google Chrome Helper (Aperitif)
+ 19856     76.9    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19859     76.8    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19853     73.1    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19605     73.0    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19692     72.8    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19820     72.1    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19681     71.1    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19690     70.5    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19569     69.7    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19588     69.7    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19596     69.0    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19589     68.8    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19626     68.1    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19829     64.4    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19861     62.6    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19448     57.6    0.0  renderer                           Google Chrome Helper (Aperitif Renderer)
+ 19461     41.4    0.0  utility [video_capture]            Google Chrome Helper (Aperitif)
+ 19383     30.5    0.0  utility [storage]                  Google Chrome Helper (Aperitif)
+ 19460     25.8    0.0  utility [audio]                    Google Chrome Helper (Aperitif)
+ 19377      7.8    0.0  crash reporter                     chrome_crashpad_handler
+
+##### AFTER - top snapshot at 15:24:45 (text equivalent of an Activity Monitor screenshot) #####
+Processes: 534 total, 2 running, 1 stuck, 531 sleeping, 3263 threads 
+2026/12/03 15:24:46
+Load Avg: 2.83, 2.49, 2.62 
+CPU usage: 5.17% user, 4.61% sys, 90.21% idle 
+PhysMem: 7528M used (1692M wired, 2336M compressor), 88M unused.
+VM: 275T vsize, 6144M framework vsize, 6738096(0) swapins, 8378457(0) swapouts.
+Networks: packets: 35264486/40G in, 17969127/8787M out.
+Disks: 62197786/1226G read, 26401819/385G written.
+PID    COMMAND          %CPU #TH   MEM   
+528    ControlCenter    18.8 8     70M-  
+164    WindowServer     16.1 19    645M+ 
+0      kernel_task      8.5  553/8 66M+  
+19947  top              7.5  1/1   4224K+
+6019   opencode.exe     3.0  27    597M  
+12641  WhatsApp         2.8  44    313M+ 
+18221  Wispr Flow       2.5  17    15M   
+11295  spotlightknowled 2.1  4     8673K 
+19375  Google Chrome    2.1  49    155M- 
+18231  Wispr Flow Helpe 1.8  20    171M  
+
+=== CLOSING stage snapshot at 15:25:34 - 0 Chrome processes ===
+   PID   RSS_MB   %CPU  PROCESS TYPE                       NAME
+
+##### CLOSING - top snapshot at 15:25:44 (text equivalent of an Activity Monitor screenshot) #####
+Processes: 495 total, 2 running, 493 sleeping, 2606 threads 
+2026/12/03 15:25:45
+Load Avg: 2.34, 2.44, 2.59 
+CPU usage: 8.43% user, 4.56% sys, 87.0% idle 
+PhysMem: 7262M used (1667M wired, 1568M compressor), 353M unused.
+VM: 218T vsize, 6144M framework vsize, 6740041(0) swapins, 8378457(0) swapouts.
+Networks: packets: 35268873/40G in, 17971187/8788M out.
+Disks: 62215694/1227G read, 26405289/385G written.
+PID    COMMAND          %CPU #TH   MEM   
+528    ControlCenter    31.5 7     70M-  
+164    WindowServer     28.1 19    626M+ 
+0      kernel_task      10.3 553/8 66M+  
+20125  top              7.3  1/1   3776K+
+11295  spotlightknowled 4.6  4     8641K+
+11673  opencode.exe     3.6  18    341M  
+5436   opencode.exe     3.4  14    334M- 
+54360  opencode.exe     3.4  13    217M- 
+12641  WhatsApp         2.8  43    314M  
+18221  Wispr Flow       2.0  17    15M-  
